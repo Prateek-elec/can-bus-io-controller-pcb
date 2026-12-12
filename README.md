@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PADS layout W008" width="100%"/>
+<img src="docs/banner.png" alt="CAN Bus I/O Controller" width="100%"/>
 
-**W008: a 4-layer, ≈ 90 × 114 mm PCB layout with 160 parts and 161 nets, placed and routed in Siemens PADS Professional.**
+**CAN-bus I/O controller with isolated outputs. A 4-layer, ≈ 90 × 114 mm PCB layout with 160 parts and 161 nets, placed and routed in Siemens PADS Professional.**
 
 ![layers](https://img.shields.io/badge/layers-4-a855f7?style=for-the-badge)
 ![parts](https://img.shields.io/badge/parts-160-3b82f6?style=for-the-badge)
