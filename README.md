@@ -17,6 +17,10 @@
 <img src="docs/screenshots/all.png" alt="PADS Professional screenshot, all layers" width="100%"/>
 <sub>Screenshot from PADS Professional with all layers shown.</sub>
 
+## Overview
+
+This is a **CAN bus I/O controller**: a **CAN node** that switches **isolated outputs** on command from the bus. It's laid out on **4 layers** in **Siemens PADS Professional**, with 160 parts on both sides of 90 × 114 mm, 237 vias and a **power layer split into 5 planes**. Modules like this are used in **industrial automation, machinery, vehicles and building control**, anywhere a central controller drives distributed I/O over a robust two-wire **CAN** network.
+
 ## Highlights
 
 - 4-layer board with parts on both sides (99 top, 61 bottom).
@@ -109,6 +113,26 @@ The most-used width is **3.9 mil**. On the outer layers, L1 runs mostly horizont
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## FAQ
+
+<details><summary><b>How should CAN bus traces be routed?</b></summary>
+
+Route CANH and CANL as a tight differential pair to the connector, keep the stub to the transceiver short, and put the termination resistor (120 Ω) near the connector if the node can be at the end of the bus.
+
+</details>
+
+<details><summary><b>Why split the power layer into 5 planes?</b></summary>
+
+Each supply (logic, isolated side, output drivers and so on) gets its own copper area on one layer, so each rail has low impedance without needing an extra layer per rail.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **CAN bus IO controller PCB** · **CAN node board layout** · **isolated output CAN module** · **4 layer industrial PCB** · **CAN bus PCB design** · **PADS Professional layout example**.
+
+**Similar boards:** [UART to CAN (DroneCAN) adapter](https://github.com/Prateek-elec/uart-to-can-gps-adapter) · [Isolated output module](https://github.com/Prateek-elec/isolated-digital-output-module-pcb) · [Isolated input module](https://github.com/Prateek-elec/isolated-digital-input-module-pcb)
+
 ## More layouts
 
 <table>
@@ -126,5 +150,7 @@ The board was opened read-only in PADS Professional through its automation inter
 **If this layout helped you, drop a ⭐.**
 
 [![Follow](https://img.shields.io/badge/follow-@Prateek--elec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prateek-elec)
+
+Designed by Prateek Sarkar, freelance PCB designer · [Need a board like this? Get in touch](mailto:prateeksarkar07@gmail.com?subject=PCB%20design%20enquiry) · [More projects](https://github.com/Prateek-elec)
 
 </div>
